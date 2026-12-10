@@ -17,15 +17,7 @@
 3.  *Створення таблиці та вміст бази даних (SQLite Viewer)*
    <img width="1192" height="323" alt="image" src="https://github.com/user-attachments/assets/f4b3c4df-407d-4840-a48f-c8788cc53c69" />
 
-
-**(приклад)** (Замість капібар та панд продемонструйте скріншот з терміналу та скріншот з БД)
-
-*![Результат виконання скрипта](https://www.shutterstock.com/image-vector/seamless-pattern-cute-summer-capybaras-600nw-2631984135.jpg?text=Вставте+скріншот+терміналу+тут)*
-
-
-*![Дані в таблиці](https://www.shutterstock.com/image-vector/cute-animal-panda-characters-set-600nw-2452710799.jpg?text=Вставте+скріншот+pgAdmin+тут)*
-
-
+(панди прикольні)
 ### 2. Контрольне запитання
 
 *Вкажіть номер вашого варіанту та дайте розгорнуту відповідь на контрольне запитання.*
